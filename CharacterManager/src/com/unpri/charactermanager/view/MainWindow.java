@@ -1,5 +1,4 @@
-
-package view;
+package com.unpri.charactermanager.view;
 
 import javax.swing.*;
 import java.awt.*;
@@ -57,4 +56,3 @@ public class MainWindow extends JFrame {
         setVisible(true);
     }
 }
-

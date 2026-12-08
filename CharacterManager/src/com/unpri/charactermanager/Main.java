@@ -1,7 +1,8 @@
+package com.unpri.charactermanager;
 
 import javax.swing.SwingUtilities;
-import view.MainWindow;
 
+import com.unpri.charactermanager.view.MainWindow;
 public class Main {
     public static void main(String[] args) {
         String[] namaKarakter = {
@@ -19,7 +20,7 @@ public class Main {
         };
 
         SwingUtilities.invokeLater(() -> {
-            new MainWindow(namaKarakter, levelKarakter);
-        });
+    new MainWindow(namaKarakter, levelKarakter);
+});
     }
 }
