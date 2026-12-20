@@ -213,13 +213,12 @@ Menampilkan hasil pengujian aplikasi pada ukuran jendela yang diperbesar dan dip
 
 <!-- Masukkan screenshot asli ke folder screenshot dan sesuaikan nama file berikut -->
 
-![Tampilan Project](screenshot/struktur-project.png)
 
 ![Tampilan Aplikasi](screenshot/tampilan-normal.png)
 
 ![Pengujian Jendela Diperbesar](screenshot/tampilan-maximize.png)
 
-![Pengujian Jendela Diperkecil](screenshot/tampilan-resize.png)
+
 
 ## 11. Kesimpulan
 
