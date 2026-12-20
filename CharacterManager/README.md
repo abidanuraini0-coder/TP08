@@ -1,10 +1,5 @@
 <img width="1272" height="588" alt="Screenshot 2026-10-16 042230" src="https://github.com/user-attachments/assets/9ee1abbe-d3c4-470d-a492-fb5ea3d96827" />
 
-<img width="1135" height="880" alt="Screenshot 2026-12-20 205919" src="https://github.com/user-attachments/assets/b9639788-0992-4760-af20-ba63d1e6d2a6" />
-
-<img width="1795" height="1005" alt="Screenshot 2026-12-20 210016" src="https://github.com/user-attachments/assets/d134d96f-f3f3-42d7-8156-ab4836597b39" />
-
-
 # TP8 – Character Manager
 
 ## 1. Deskripsi Praktikum
