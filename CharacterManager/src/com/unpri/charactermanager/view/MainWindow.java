@@ -1,58 +1,69 @@
+
 package com.unpri.charactermanager.view;
 
 import javax.swing.*;
 import java.awt.*;
 
+import com.unpri.charactermanager.model.Character;
+import com.unpri.charactermanager.model.CharacterManager;
+
 public class MainWindow extends JFrame {
 
-    public MainWindow(String[] namaKarakter, int[] levelKarakter) {
-        setTitle("Daftar Karakter Game");
-        setSize(400, 350);
+    public MainWindow(CharacterManager manager) {
+
+        setTitle("Character Manager");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setSize(500, 400);
+        setMinimumSize(new Dimension(350, 300));
         setLocationRelativeTo(null);
 
-        JPanel panel = new JPanel();
-        panel.setLayout(new BoxLayout(panel, BoxLayout.Y_AXIS));
-        panel.setBorder(
+        JPanel mainPanel = new JPanel(new BorderLayout(10, 10));
+        mainPanel.setBorder(
             BorderFactory.createEmptyBorder(20, 20, 20, 20)
         );
 
-        JLabel judul = new JLabel("Daftar Karakter");
-        judul.setFont(new Font("Arial", Font.BOLD, 18));
-        panel.add(judul);
-        panel.add(Box.createVerticalStrut(10));
+        JLabel judul = new JLabel(
+            "DAFTAR KARAKTER GAME",
+            SwingConstants.CENTER
+        );
 
-        int totalLevel = 0;
+        judul.setFont(new Font("Arial", Font.BOLD, 20));
+        mainPanel.add(judul, BorderLayout.NORTH);
 
-        // Loop untuk menampilkan semua karakter
-        for (int i = 0; i < namaKarakter.length; i++) {
-            JLabel labelKarakter = new JLabel(
-                namaKarakter[i] + " - Level " + levelKarakter[i]
+        JPanel daftarKarakter = new JPanel();
+        daftarKarakter.setLayout(
+            new BoxLayout(daftarKarakter, BoxLayout.Y_AXIS)
+        );
+
+        for (Character character : manager.getAllCharacters()) {
+
+            JLabel label = new JLabel(
+                character.getName()
+                + " | " + character.getType()
+                + " | Level " + character.getLevel()
             );
 
-            panel.add(labelKarakter);
-            totalLevel += levelKarakter[i];
+            label.setFont(new Font("Arial", Font.PLAIN, 15));
+            label.setBorder(
+                BorderFactory.createEmptyBorder(8, 5, 8, 5)
+            );
+
+            daftarKarakter.add(label);
         }
 
-        // Menghitung rata-rata dengan aman
-        double rataRata = namaKarakter.length > 0
-            ? (double) totalLevel / namaKarakter.length
-            : 0.0;
-
-        panel.add(Box.createVerticalStrut(15));
+        JScrollPane scrollPane = new JScrollPane(daftarKarakter);
+        mainPanel.add(scrollPane, BorderLayout.CENTER);
 
         JLabel statistik = new JLabel(
-            String.format(
-                java.util.Locale.US,
-                "Rata-rata Level: %.2f",
-                rataRata
-            )
+            "Total Karakter: " + manager.getTotalCharacters()
+            + " | Rata-rata Level: "
+            + String.format("%.2f", manager.getAverageLevel())
         );
 
         statistik.setFont(new Font("Arial", Font.BOLD, 14));
-        panel.add(statistik);
+        mainPanel.add(statistik, BorderLayout.SOUTH);
 
-        add(panel);
+        add(mainPanel);
         setVisible(true);
     }
 }
