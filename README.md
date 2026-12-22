@@ -216,8 +216,6 @@ Menampilkan hasil pengujian aplikasi pada ukuran jendela yang diperbesar dan dip
 
 <!-- Masukkan screenshot asli ke folder screenshot dan sesuaikan nama file berikut -->
 
-<img width="1272" height="588" alt="Screenshot 2026-10-16 042230" src="https://github.com/user-attachments/assets/9ee1abbe-d3c4-470d-a492-fb5ea3d96827" />
-
 <img width="1135" height="880" alt="Screenshot 2026-12-20 205919" src="https://github.com/user-attachments/assets/7cb3921f-64ca-420c-9aaa-1961398a84b2" />
 
 <img width="1795" height="1005" alt="Screenshot 2026-12-20 210016" src="https://github.com/user-attachments/assets/46dd56af-4401-4b67-8041-62ef4dbbcc24" />
